@@ -1,0 +1,28 @@
+# Project Configuration
+project_name = "govlakehouse"
+environment  = "dev"
+location     = "westeurope"
+
+# Databricks Configuration
+databricks_account_id = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"  # Your Databricks account ID
+databricks_sku        = "premium"
+
+# Storage Configuration
+storage_account_tier     = "Standard"
+storage_replication_type = "LRS"
+
+# Unity Catalog Configuration
+unity_catalog_metastore_name = "banking-metastore"
+unity_admin_group            = "data-engineers"
+
+# Network Configuration (optional)
+enable_private_endpoints = false
+vnet_address_space       = ["10.0.0.0/16"]
+
+# Tags
+tags = {
+  Project     = "GovernedLakehouse"
+  Environment = "Development"
+  ManagedBy   = "Terraform"
+  CostCenter  = "DataPlatform"
+}

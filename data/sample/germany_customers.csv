@@ -1,0 +1,101 @@
+cust_id_de,vorname,nachname,birth_date,stadt,strasse,plz,konto_id,email,telefon,erstellt_am
+DE-001,Hans,Mueller,15.03.1985,Berlin,Unter den Linden 12,10117,ACC-DE-1001,hans.mueller@email.de,+49-30-12345678,01.01.2020
+DE-002,Anna,Schmidt,22.07.1990,Munich,Marienplatz 5,80331,ACC-DE-1002,anna.schmidt@gmail.com,+49-89-87654321,15.03.2020
+DE-003,Thomas,Weber,08.11.1978,Hamburg,Reeperbahn 100,20359,ACC-DE-1003,t.weber@web.de,+49-40-11223344,22.06.2019
+DE-004,Maria,Fischer,30.04.1982,Frankfurt,Zeil 45,60313,ACC-DE-1004,maria.fischer@outlook.de,+49-69-55667788,10.09.2021
+DE-005,Michael,Wagner,14.09.1975,Cologne,Hohe Strasse 78,50667,ACC-DE-1005,m.wagner@gmx.de,+49-221-99887766,05.02.2018
+DE-006,Sophie,Becker,25.12.1995,Stuttgart,Koenigstrasse 22,70173,ACC-DE-1006,sophie.becker@email.de,+49-711-44556677,18.11.2022
+DE-007,Lukas,Hoffmann,03.06.1988,Dusseldorf,Schadowstrasse 15,40212,ACC-DE-1007,lukas.hoffmann@yahoo.de,+49-211-33221100,07.04.2020
+DE-008,Emma,Schaefer,17.02.1992,Leipzig,Augustusplatz 8,04109,ACC-DE-1008,emma.schaefer@gmail.com,+49-341-66778899,29.07.2021
+DE-009,Felix,Koch,11.08.1980,Dresden,Prager Strasse 44,01069,ACC-DE-1009,f.koch@web.de,+49-351-11002233,03.12.2019
+DE-010,Laura,Richter,29.01.1987,Nuremberg,Karolinenstrasse 10,90402,ACC-DE-1010,laura.richter@email.de,+49-911-55443322,14.08.2020
+DE-011,Jan,De Vries,05.05.1983,Berlin,Friedrichstrasse 200,10117,ACC-DE-1011,jan.devries@email.de,+49-30-98765432,20.01.2021
+DE-012,Eva,Jansen,18.10.1991,Munich,Leopoldstrasse 80,80802,ACC-DE-1012,eva.jansen@gmail.com,+49-89-12348765,11.05.2022
+DE-013,Peter,Bakker,07.03.1979,Hamburg,Jungfernstieg 33,20354,ACC-DE-1013,p.bakker@web.de,+49-40-56781234,28.09.2019
+DE-014,Christina,Visser,24.08.1986,Frankfurt,Kaiserstrasse 55,60329,ACC-DE-1014,christina.visser@outlook.de,+49-69-43218765,16.03.2020
+DE-015,Andreas,Meyer,12.04.1974,Cologne,Schildergasse 90,50667,ACC-DE-1015,andreas.meyer@gmx.de,+49-221-87651234,02.06.2018
+DE-016,Katrin,Schulz,09.09.1993,Stuttgart,Schulstrasse 17,70173,ACC-DE-1016,katrin.schulz@email.de,+49-711-23456789,25.10.2022
+DE-017,Markus,Bauer,21.11.1981,Berlin,Alexanderplatz 1,10178,ACC-DE-1017,markus.bauer@yahoo.de,+49-30-34567890,08.07.2020
+DE-018,Julia,Klein,06.07.1989,Munich,Sendlinger Strasse 25,80331,ACC-DE-1018,julia.klein@gmail.com,+49-89-45678901,19.02.2021
+DE-019,Stefan,Wolf,28.02.1976,Hamburg,Moenckebergstrasse 60,20095,ACC-DE-1019,stefan.wolf@web.de,+49-40-56789012,04.11.2019
+DE-020,Sabine,Zimmermann,13.05.1984,Frankfurt,Goethestrasse 30,60313,ACC-DE-1020,sabine.zimmermann@email.de,+49-69-67890123,31.08.2020
+DE-021,Daniel,Krueger,02.10.1990,Cologne,Breite Strasse 120,50667,ACC-DE-1021,daniel.krueger@gmx.de,+49-221-78901234,17.04.2022
+DE-022,Claudia,Braun,19.06.1977,Stuttgart,Calwerstrasse 8,70173,ACC-DE-1022,claudia.braun@outlook.de,+49-711-89012345,06.01.2019
+DE-023,Tobias,Hartmann,16.12.1985,Dusseldorf,Koenigsallee 45,40212,ACC-DE-1023,tobias.hartmann@email.de,+49-211-90123456,23.06.2020
+DE-024,Monika,Werner,04.04.1988,Leipzig,Grimmaische Strasse 15,04109,ACC-DE-1024,monika.werner@gmail.com,+49-341-01234567,09.09.2021
+DE-025,Matthias,Schmitt,27.09.1973,Dresden,Wilsdruffer Strasse 20,01067,ACC-DE-1025,m.schmitt@web.de,+49-351-12345670,12.03.2018
+DE-026,Nina,Lange,10.01.1994,Nuremberg,Breite Gasse 50,90402,ACC-DE-1026,nina.lange@email.de,+49-911-23456701,28.11.2022
+DE-027,Christoph,Schwarz,23.07.1982,Berlin,Potsdamer Platz 10,10785,ACC-DE-1027,christoph.schwarz@yahoo.de,+49-30-34567012,15.05.2020
+DE-028,Birgit,Zimmermann,08.03.1986,Munich,Maximilianstrasse 35,80539,ACC-DE-1028,birgit.zimmermann@gmail.com,+49-89-45670123,01.08.2021
+DE-029,Joerg,Krause,31.10.1978,Hamburg,Spitalerstrasse 22,20095,ACC-DE-1029,joerg.krause@web.de,+49-40-56701234,24.02.2019
+DE-030,Susanne,Neumann,14.06.1991,Frankfurt,Rossmarkt 18,60311,ACC-DE-1030,susanne.neumann@email.de,+49-69-67012345,10.10.2020
+DE-031,Alexander,Vogel,26.02.1980,Cologne,Neumarkt 8,50667,ACC-DE-1031,alex.vogel@gmx.de,+49-221-70123456,03.04.2022
+DE-032,Petra,Frank,01.08.1987,Stuttgart,Marktstrasse 40,70173,ACC-DE-1032,petra.frank@outlook.de,+49-711-01234560,21.07.2019
+DE-033,Robert,Keller,20.11.1983,Dusseldorf,Berliner Allee 30,40212,ACC-DE-1033,robert.keller@email.de,+49-211-12345601,07.01.2021
+DE-034,Kerstin,Ludwig,15.04.1989,Leipzig,Petersstrasse 25,04109,ACC-DE-1034,kerstin.ludwig@gmail.com,+49-341-23456012,29.05.2022
+DE-035,Martin,Walter,07.12.1975,Dresden,Hauptstrasse 55,01097,ACC-DE-1035,martin.walter@web.de,+49-351-34560123,18.09.2018
+DE-036,Heike,Peters,22.09.1992,Nuremberg,Ludwigstrasse 20,90402,ACC-DE-1036,heike.peters@email.de,+49-911-45601234,05.12.2022
+DE-037,Oliver,Simon,11.05.1981,Berlin,Kurfuerstendamm 100,10709,ACC-DE-1037,oliver.simon@yahoo.de,+49-30-56012345,22.03.2020
+DE-038,Anja,Berger,03.01.1985,Munich,Theatinerstrasse 18,80333,ACC-DE-1038,anja.berger@gmail.com,+49-89-60123456,14.06.2021
+DE-039,Patrick,Martin,18.08.1977,Hamburg,Grosse Bergstrasse 40,22767,ACC-DE-1039,patrick.martin@web.de,+49-40-01234561,09.11.2019
+DE-040,Silke,Friedrich,29.03.1990,Frankfurt,Mainzer Landstrasse 75,60329,ACC-DE-1040,silke.friedrich@email.de,+49-69-12345012,26.08.2020
+DE-041,Uwe,Haas,06.10.1984,Cologne,Mittelstrasse 15,50672,ACC-DE-1041,uwe.haas@gmx.de,+49-221-23450123,11.02.2022
+DE-042,Marion,Kaiser,25.06.1988,Stuttgart,Rotebuehlstrasse 65,70178,ACC-DE-1042,marion.kaiser@outlook.de,+49-711-34501234,04.05.2019
+DE-043,Ralf,Engel,12.02.1976,Dusseldorf,Immermannstrasse 50,40210,ACC-DE-1043,ralf.engel@email.de,+49-211-45012345,27.09.2020
+DE-044,Brigitte,Voigt,09.07.1993,Leipzig,Nikolaistrasse 10,04109,ACC-DE-1044,brigitte.voigt@gmail.com,+49-341-50123456,16.01.2023
+DE-045,Dieter,Horn,21.04.1979,Dresden,Bautzner Strasse 30,01099,ACC-DE-1045,dieter.horn@web.de,+49-351-01234502,08.06.2018
+DE-046,Angelika,Roth,14.11.1986,Nuremberg,Koenigstrasse 85,90402,ACC-DE-1046,angelika.roth@email.de,+49-911-12340123,30.10.2022
+DE-047,Holger,Seidel,30.08.1982,Berlin,Tauentzienstrasse 20,10789,ACC-DE-1047,holger.seidel@yahoo.de,+49-30-23401234,19.04.2020
+DE-048,Ute,Arnold,17.05.1991,Munich,Brienner Strasse 45,80333,ACC-DE-1048,ute.arnold@gmail.com,+49-89-34012345,02.07.2021
+DE-049,Wolfgang,Schreiber,05.12.1974,Hamburg,Gerhofstrasse 15,20354,ACC-DE-1049,wolfgang.schreiber@web.de,+49-40-40123456,25.01.2019
+DE-050,Gisela,Kuhn,28.09.1987,Frankfurt,Schillerstrasse 28,60313,ACC-DE-1050,gisela.kuhn@email.de,+49-69-01230123,13.05.2020
+DE-051,Hendrik,Van Der Berg,15.03.1985,Berlin,Charlottenstrasse 50,10117,ACC-DE-1051,hendrik.vdberg@email.de,+49-30-11112222,01.06.2021
+DE-052,Sophie,De Jong,22.07.1990,Munich,Residenzstrasse 10,80333,ACC-DE-1052,s.dejong@gmail.com,+49-89-33334444,18.09.2022
+DE-053,Pieter,Smit,08.11.1978,Hamburg,Ballindamm 25,20095,ACC-DE-1053,pieter.smit@web.de,+49-40-55556666,05.02.2020
+DE-054,Lotte,Mulder,30.04.1982,Frankfurt,Opernplatz 2,60313,ACC-DE-1054,lotte.mulder@outlook.de,+49-69-77778888,22.11.2021
+DE-055,Willem,Bos,14.09.1975,Cologne,Hahnenstrasse 30,50667,ACC-DE-1055,w.bos@gmx.de,+49-221-99990000,09.04.2019
+DE-056,Ingrid,Dekker,25.12.1995,Stuttgart,Tuebinger Strasse 15,70173,ACC-DE-1056,ingrid.dekker@email.de,+49-711-11110000,27.07.2023
+DE-057,Klaas,Van Dijk,03.06.1988,Dusseldorf,Steinstrasse 8,40212,ACC-DE-1057,klaas.vandijk@yahoo.de,+49-211-22223333,14.12.2020
+DE-058,Marije,Peters,17.02.1992,Leipzig,Hainstrasse 12,04109,ACC-DE-1058,marije.peters@gmail.com,+49-341-44445555,01.03.2022
+DE-059,Dirk,Janssen,11.08.1980,Dresden,Altmarkt 15,01067,ACC-DE-1059,dirk.janssen@web.de,+49-351-66667777,19.08.2019
+DE-060,Annemarie,Hendriks,29.01.1987,Nuremberg,Lorenzkirche 5,90402,ACC-DE-1060,annemarie.hendriks@email.de,+49-911-88889999,06.01.2021
+DE-061,Frank,Huber,02.09.1984,Berlin,Hackescher Markt 3,10178,ACC-DE-1061,frank.huber@gmx.de,+49-30-10203040,15.07.2020
+DE-062,Melanie,Fuchs,23.03.1989,Munich,Odeonsplatz 12,80539,ACC-DE-1062,melanie.fuchs@outlook.de,+49-89-50607080,03.11.2021
+DE-063,Sven,Stein,16.07.1977,Hamburg,Rathausmarkt 1,20095,ACC-DE-1063,sven.stein@email.de,+49-40-90102030,20.04.2019
+DE-064,Tanja,Grosse,04.01.1992,Frankfurt,Bockenheimer Landstrasse 100,60323,ACC-DE-1064,tanja.grosse@gmail.com,+49-69-40506070,08.08.2022
+DE-065,Christian,Winter,19.10.1980,Cologne,Hohe Pforte 22,50676,ACC-DE-1065,christian.winter@web.de,+49-221-80901020,26.02.2020
+DE-066,Nadine,Sommer,08.05.1986,Stuttgart,Eberhardstrasse 35,70173,ACC-DE-1066,nadine.sommer@email.de,+49-711-30405060,13.06.2021
+DE-067,Marco,Lehmann,27.12.1983,Dusseldorf,Graf-Adolf-Strasse 80,40210,ACC-DE-1067,marco.lehmann@yahoo.de,+49-211-70809010,01.10.2019
+DE-068,Simone,Herrmann,13.08.1990,Leipzig,Bruehl 65,04109,ACC-DE-1068,simone.herrmann@gmail.com,+49-341-20304050,18.03.2023
+DE-069,Florian,Koenig,01.04.1978,Dresden,Neumarkt 20,01067,ACC-DE-1069,florian.koenig@web.de,+49-351-60708090,05.09.2018
+DE-070,Stefanie,Beck,22.11.1985,Nuremberg,Obstmarkt 8,90403,ACC-DE-1070,stefanie.beck@email.de,+49-911-10203050,23.12.2022
+DE-071,Bernhard,Schubert,10.06.1981,Berlin,Oranienburger Strasse 40,10117,ACC-DE-1071,bernhard.schubert@gmx.de,+49-30-40506080,10.05.2020
+DE-072,Verena,Maier,06.02.1988,Munich,Kaufingerstrasse 25,80331,ACC-DE-1072,verena.maier@outlook.de,+49-89-70809020,28.08.2021
+DE-073,Thorsten,Albrecht,24.09.1975,Hamburg,Neuer Wall 50,20354,ACC-DE-1073,thorsten.albrecht@email.de,+49-40-10205030,15.01.2019
+DE-074,Andrea,Lorenz,15.04.1993,Frankfurt,Fressgasse 10,60311,ACC-DE-1074,andrea.lorenz@gmail.com,+49-69-30408050,02.06.2023
+DE-075,Karsten,Brandt,07.01.1979,Cologne,Ehrenstrasse 45,50672,ACC-DE-1075,karsten.brandt@web.de,+49-221-50703090,20.09.2018
+DE-076,Martina,Hansen,29.07.1984,Stuttgart,Kronprinzstrasse 20,70173,ACC-DE-1076,martina.hansen@email.de,+49-711-80102040,07.02.2022
+DE-077,Gerald,Schuster,18.12.1990,Dusseldorf,Flinger Strasse 35,40213,ACC-DE-1077,gerald.schuster@yahoo.de,+49-211-10304050,25.05.2020
+DE-078,Dagmar,Moeller,03.05.1977,Leipzig,Thomaskirchhof 15,04109,ACC-DE-1078,dagmar.moeller@gmail.com,+49-341-50608070,12.10.2021
+DE-079,Jochen,Boehm,26.10.1986,Dresden,Kreuzstrasse 8,01067,ACC-DE-1079,jochen.boehm@web.de,+49-351-80100200,30.03.2019
+DE-080,Daniela,Pfeiffer,11.03.1983,Nuremberg,Josephsplatz 12,90403,ACC-DE-1080,daniela.pfeiffer@email.de,+49-911-20300400,17.07.2022
+DE-081,Guenter,Kraft,05.08.1974,Berlin,Gendarmenmarkt 5,10117,ACC-DE-1081,guenter.kraft@gmx.de,+49-30-30400500,04.12.2018
+DE-082,Cornelia,Winkler,20.01.1991,Munich,Dienerstrasse 12,80331,ACC-DE-1082,cornelia.winkler@outlook.de,+49-89-40500600,21.04.2023
+DE-083,Norbert,Dietrich,14.06.1978,Hamburg,Colonnaden 20,20354,ACC-DE-1083,norbert.dietrich@email.de,+49-40-50600700,09.09.2019
+DE-084,Beate,Hauser,02.11.1985,Frankfurt,Neue Mainzer Strasse 50,60311,ACC-DE-1084,beate.hauser@gmail.com,+49-69-60700800,26.01.2022
+DE-085,Axel,Lindner,25.04.1982,Cologne,Auf dem Berlich 10,50667,ACC-DE-1085,axel.lindner@web.de,+49-221-70800900,13.06.2020
+DE-086,Renate,Baumann,17.09.1989,Stuttgart,Lautenschlagerstrasse 8,70173,ACC-DE-1086,renate.baumann@email.de,+49-711-80901000,01.11.2021
+DE-087,Volker,Franke,09.02.1976,Dusseldorf,Kasernenstrasse 25,40213,ACC-DE-1087,volker.franke@yahoo.de,+49-211-91001100,18.03.2019
+DE-088,Ulrike,Otto,28.07.1992,Leipzig,Burgplatz 5,04109,ACC-DE-1088,ulrike.otto@gmail.com,+49-341-01101200,05.08.2023
+DE-089,Werner,Ritter,12.12.1979,Dresden,Schlossstrasse 15,01067,ACC-DE-1089,werner.ritter@web.de,+49-351-11201300,22.01.2018
+DE-090,Ingeborg,Hahn,04.05.1986,Nuremberg,Hefnersplatz 3,90402,ACC-DE-1090,ingeborg.hahn@email.de,+49-911-21301400,10.05.2022
+DE-091,Helmut,Busch,23.10.1983,Berlin,Savignyplatz 8,10623,ACC-DE-1091,helmut.busch@gmx.de,+49-30-31401500,27.09.2020
+DE-092,Elke,Vogler,16.03.1990,Munich,Rindermarkt 6,80331,ACC-DE-1092,elke.vogler@outlook.de,+49-89-41501600,14.02.2022
+DE-093,Ruediger,Graf,08.08.1977,Hamburg,Dammtorstrasse 30,20354,ACC-DE-1093,ruediger.graf@email.de,+49-40-51601700,02.07.2019
+DE-094,Gabriele,Steiner,30.01.1984,Frankfurt,Liebfrauenberg 25,60313,ACC-DE-1094,gabriele.steiner@gmail.com,+49-69-61701800,19.11.2021
+DE-095,Klaus,Jost,21.06.1981,Cologne,Komoedinstrasse 20,50667,ACC-DE-1095,klaus.jost@web.de,+49-221-71801900,06.04.2020
+DE-096,Heidi,Geiger,13.11.1988,Stuttgart,Charlottenstrasse 15,70182,ACC-DE-1096,heidi.geiger@email.de,+49-711-81902000,24.08.2022
+DE-097,Erich,Stark,06.04.1975,Dusseldorf,Corneliusstrasse 10,40215,ACC-DE-1097,erich.stark@yahoo.de,+49-211-92002100,11.01.2019
+DE-098,Ursula,Mayer,27.09.1992,Leipzig,Dittrichring 18,04109,ACC-DE-1098,ursula.mayer@gmail.com,+49-341-02102200,29.05.2023
+DE-099,Manfred,Reuter,19.02.1979,Dresden,Waisenhausstrasse 12,01067,ACC-DE-1099,manfred.reuter@web.de,+49-351-12202300,16.10.2018
+DE-100,Jutta,Bosch,10.07.1986,Nuremberg,Laufer Platz 5,90403,ACC-DE-1100,jutta.bosch@email.de,+49-911-22302400,03.03.2022
